@@ -33,3 +33,7 @@ print(df["company.display_name"].nunique())
 
 print("\nMissing Salary Percentage:")
 print(df[["salary_min", "salary_max"]].isna().mean() * 100)
+
+
+print("\nLocation Counts:")
+print(df["location.display_name"].value_counts().head(20))

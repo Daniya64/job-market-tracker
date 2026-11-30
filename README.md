@@ -23,3 +23,11 @@ This project tracks data-related job postings in India daily and identifies curr
 - **Data Source:** Adzuna API
 - **Cloud Platform:** AWS
 - **Goal:** Track job market trends, hiring demand, salary information, and job opportunities.
+
+
+### Experience Level Classification
+
+Experience levels are classified using job-title keywords.
+This is a rule-based approach and may not accurately identify
+the actual experience required in every job description.
+Jobs without matching keywords are marked as "Not specified".
