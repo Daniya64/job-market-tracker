@@ -1,4 +1,16 @@
 job_id,title,company,role,skill
+5983333879,IDP Education - Data Modeler - Metadata Management,IDP Education Ltd,Other,Data Engineering
+5983286447,AWS - Snowflake Developer,HTC Global Services,Other,AWS
+5983286447,AWS - Snowflake Developer,HTC Global Services,Other,Data Engineering
+5983286324,Data Engineer,People Prime Worldwide,Data Engineer,Python
+5983286324,Data Engineer,People Prime Worldwide,Data Engineer,Google Cloud
+5983286324,Data Engineer,People Prime Worldwide,Data Engineer,ETL
+5983286324,Data Engineer,People Prime Worldwide,Data Engineer,Data Engineering
+5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,SQL
+5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,Power BI
+5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,AWS
+5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,Azure
+5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,ETL
 5983007183,Specialist - Data Engineering,LTM,Data Engineer,Tableau
 5983007183,Specialist - Data Engineering,LTM,Data Engineer,Data Visualization
 5982738631,Deputy Unit Manager - Operations and Service,Bajaj Finance,Other,SQL
@@ -54,12 +66,14 @@ job_id,title,company,role,skill
 5980717962,Data engineer,Wissen Technology,Data Engineer,Spark
 5980717962,Data engineer,Wissen Technology,Data Engineer,ETL
 5980687412,Senior Data Operations Analyst / Team Lead,dotSolved Systems Inc.,Other,Communication
-5980676550,"Data Engineer I, CMT",ADCI - BLR - DTA,Data Engineer,AWS
-5980676550,"Data Engineer I, CMT",ADCI - BLR - DTA,Data Engineer,Data Engineering
 5980611449,Senior Data Analyst,dentsu,Data Analyst,SQL
 5980611449,Senior Data Analyst,dentsu,Data Analyst,Power BI
 5980611449,Senior Data Analyst,dentsu,Data Analyst,Data Analysis
 5980463476,Data Analytics 4,U.S. Bank,Other,Excel
+5983448707,QA Automation - Manager,State Street,Other,AWS
+5983403886,Technical Consultant,Weekday AI,Other,Java
+5983333856,Business Analyst,Flexing It,Business Analyst,Python
+5983333856,Business Analyst,Flexing It,Business Analyst,SQL
 5983007403,Engineering Manager,ascendion,Other,React
 5982737306,IN_Manager_Informatica & MDM_GCC_Advisory_Gurgaon,PricewaterhouseCoopers,Other,Data Engineering
 5982732226,Urgent Job Opening For Vb.net Developers,Prajakta Jobs,Other,SQL
@@ -86,60 +100,6 @@ job_id,title,company,role,skill
 5981952761,"Sr Software Engineer (5-8years into Selenium,Katalon)",Global Payment Holding Company,Other,C#
 5981952486,Back End Python and Automation Testing – Pune,FIS Capital Markets,Other,Python
 5981933755,FileNet & DOJO Developer,CGI,Other,Java
-5981928895,Business Analyst – New Business Unit,Pplanet HR Services,Business Analyst,SQL
-5981928895,Business Analyst – New Business Unit,Pplanet HR Services,Business Analyst,Data Visualization
-5981925943,Senior Full Stack Developer,Zensar Technologies,Other,SQL
-5981925943,Senior Full Stack Developer,Zensar Technologies,Other,C#
-5983169087,Lead Software Engineer - Python - GenAI,JPMorgan Chase,Other,Python
-5983007546,AI/ML/Gen AI Engineer,ascendion,Other,Machine Learning
-5983007366,Workforce Analyst,IBM,Other,Data Analysis
-5983007435,Senior Specialist - Software Engineering,LTM,Other,Python
-5983007435,Senior Specialist - Software Engineering,LTM,Other,Java
-5983007435,Senior Specialist - Software Engineering,LTM,Other,Spark
-5983007335,Sr. Python Developer,Emerson,Other,Python
-5983007335,Sr. Python Developer,Emerson,Other,SQL
-5983007335,Sr. Python Developer,Emerson,Other,PostgreSQL
-5983007335,Sr. Python Developer,Emerson,Other,MySQL
-5982737081,AI / ML Engineer,Accenture,Other,Deep Learning
-5982731687,Software Engineer - Data,IMC,Other,Python
-5982731687,Software Engineer - Data,IMC,Other,Java
-5982731687,Software Engineer - Data,IMC,Other,Spark
-5982731687,Software Engineer - Data,IMC,Other,Hadoop
-5982731526,Data Engineer,MM Staffing & Career Consultants,Data Engineer,Spark
-5982730805,Senior Manager - Data Science,dentsu,Other,Data Engineering
-5982730404,IN_Specialist 3_Gen AI_GCC_Advisory_Bangalore,PricewaterhouseCoopers,Other,Data Analysis
-5982729897,Software Product Management III_SUPPORT SERVICES_0749_8147_1033979,Kotak Mahindra Bank,Other,Data Engineering
-5982729044,Senior Full Stack Developer,Highrise Solutions LLP,Other,Node.js
-5982729044,Senior Full Stack Developer,Highrise Solutions LLP,Other,Docker
-5982726974,Data Metrics Architect - Assistant Manager,Renault Group,Other,Google Cloud
-5982726974,Data Metrics Architect - Assistant Manager,Renault Group,Other,Data Engineering
-5982724261,Senior Microsoft Fabric Data Engineer (On Contract),Westernacher Consulting,Data Engineer,SQL
-5982724261,Senior Microsoft Fabric Data Engineer (On Contract),Westernacher Consulting,Data Engineer,Power BI
-5982716701,Data Engineering II_SUPPORT SERVICES_0759_1461_1107705,Kotak Mahindra Bank,Data Engineer,Data Engineering
-5982716281,Machine Learning Engineer,HP,Other,Machine Learning
-5982605893,DATA SCIENTIST L3,Wipro,Data Scientist,Machine Learning
-5982439454,Forward Deployed Data Scientist,SAP,Data Scientist,Python
-5982439454,Forward Deployed Data Scientist,SAP,Data Scientist,SQL
-5982439454,Forward Deployed Data Scientist,SAP,Data Scientist,Machine Learning
-5982439454,Forward Deployed Data Scientist,SAP,Data Scientist,Statistics
-5982439454,Forward Deployed Data Scientist,SAP,Data Scientist,TensorFlow
-5982439454,Forward Deployed Data Scientist,SAP,Data Scientist,PyTorch
-5982439454,Forward Deployed Data Scientist,SAP,Data Scientist,Scikit-learn
-5982437736,Senior Gen AI Engineer - Vice President,Citigroup,Other,Python
-5982300441,AI/ML Engineer,Infosys Limited,Other,Machine Learning
-5982300441,AI/ML Engineer,Infosys Limited,Other,Deep Learning
-5982300408,Senior Associate Technology L2_RightAngle,Publicis Sapient,Other,SQL
-5982300408,Senior Associate Technology L2_RightAngle,Publicis Sapient,Other,C#
-5982300445,"Gen Ai, LLM Engineer",Infosys Limited,Other,Azure
-5982300388,Data Scientist,Seven N Half Private Limited,Data Scientist,Machine Learning
-5982295977,AI & Python Backend Engineer,Beyond Border Consultants,Other,Python
-5982295885,ML Systems Engineer,Umanist Staffing LLC,Other,Machine Learning
-5982295887,"Lead Engineer, Production ML & Model Reliability",Umanist Staffing LLC,Other,Machine Learning
-5982295772,AI Architect,viraaj hr solutions,Other,Machine Learning
-5982295783,Data Scientist-GCP- PL,Iassess Consultants,Data Scientist,Python
-5982295764,Data Scientist ( Agentic AI / GenAI Engineer )_Rz,Iassess Consultants,Data Scientist,Python
-5981957647,Data Science Engineer 4,Amadeus,Other,Machine Learning
-5981957647,Data Science Engineer 4,Amadeus,Other,Data Engineering
 5982732872,Power BI Administrator (SE/SSE),Highrise Solutions LLP,BI Developer,SQL
 5982732872,Power BI Administrator (SE/SSE),Highrise Solutions LLP,BI Developer,Data Analysis
 5982732872,Power BI Administrator (SE/SSE),Highrise Solutions LLP,BI Developer,ETL
@@ -228,7 +188,3 @@ job_id,title,company,role,skill
 5971684857,Data Engineering & Agentic AI,Bosch Group,Data Engineer,Power BI
 5971231016,Senior BI Analyst - Power BI & Commercial Analytics,TE Connectivity,BI Developer,Power BI
 5971230670,Project Controls Engineer - Contract,Burns & McDonnell,Other,Communication
-5971230123,Cloud Solution Architect - Dynamics 365,Microsoft Corporation,Other,Azure
-5970565507,Manager Analytics,Sigmoid,Other,Power BI
-5970565507,Manager Analytics,Sigmoid,Other,Data Engineering
-5970550178,Cloud Solution Architect - Dynamics 365,Microsoft,Other,Azure

@@ -249,7 +249,7 @@ def clean(df):
     return df
 
 
-if __name__ == "__main__":
+def main():
 
     raw_df = load_latest_raw()
 
@@ -331,3 +331,7 @@ if __name__ == "__main__":
     )
 
     print("\nCleaning pipeline completed successfully!")
+
+
+if __name__ == "__main__":
+    main()
