@@ -13,3 +13,13 @@ This project tracks data-related job postings in India daily and identifies curr
 4. What are the salary ranges by role and city?
 5. Which companies hire the most?
 6. What share of jobs are entry-level / fresher friendly?
+
+## Project Scope
+
+- **Roles:** Data Analyst, Business Analyst, Data Scientist, Power BI Developer
+- **Country:** India
+- **Cities:** Hyderabad, Bengaluru, Pune, Chennai, Mumbai, Delhi NCR
+- **Update Frequency:** Daily
+- **Data Source:** Adzuna API
+- **Cloud Platform:** AWS
+- **Goal:** Track job market trends, hiring demand, salary information, and job opportunities.
