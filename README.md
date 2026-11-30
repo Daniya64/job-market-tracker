@@ -31,3 +31,13 @@ Experience levels are classified using job-title keywords.
 This is a rule-based approach and may not accurately identify
 the actual experience required in every job description.
 Jobs without matching keywords are marked as "Not specified".
+
+
+## Skill Extraction
+
+- Implemented regex-based skill extraction using Python.
+- Identified 29 unique technical and professional skills across 505 job postings.
+- Generated a long-format job-skill dataset with 233 job-skill records.
+- Analyzed frequently mentioned skills including Power BI, SQL, Python, ETL, and Machine Learning.
+
+**Note:** Skill extraction is based on available job posting previews, as some API descriptions are limited to approximately 500 characters.
