@@ -1,8 +1,9 @@
 
-import extract
-import transform
-import skills
-import load
+from . import extract
+from . import skills
+from . import transform
+from . import load
+from . import export
 
 
 def main():
@@ -20,6 +21,9 @@ def main():
 
     print("\nSTEP 4: LOADING DATA INTO DATABASE")
     load.main()
+
+    print("\nSTEP 5: EXPORTING DATA FOR DASHBOARD")
+    export.main()
 
     print("\n========== JOBPULSE PIPELINE COMPLETED ==========")
 
