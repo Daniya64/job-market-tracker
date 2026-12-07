@@ -194,3 +194,24 @@ job-market-tracker/
 ## Project Goal
 
 To develop an end-to-end job-market tracking and analysis pipeline that transforms raw job listings into useful insights about job roles, required skills, salaries, experience levels, and hiring trends.
+
+
+Note: New Jobs Today may initially match Total Jobs
+after a database reset. It will reflect daily additions
+correctly as new daily snapshots accumulate.
+
+
+
+count    349.000000
+mean     497.968481
+std       24.803518
+min      117.000000
+25%      500.000000
+50%      500.000000
+75%      500.000000
+max      500.000000
+Name: description, dtype: float64
+
+salary_is_predicted
+0    562
+Name: count, dtype: int64

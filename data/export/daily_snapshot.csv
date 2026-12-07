@@ -1,4 +1,5 @@
 snapshot_date,role_clean,total_openings
+<<<<<<< HEAD
 2026-11-30,BI Developer,22
 2026-11-30,Business Analyst,39
 2026-11-30,Data Analyst,39
@@ -53,3 +54,13 @@ snapshot_date,role_clean,total_openings
 2026-12-08,Data Engineer,35
 2026-12-08,Data Scientist,23
 2026-12-08,Other,366
+=======
+2026-12-07,BI Developer,23
+2026-12-07,Business Analyst,108
+2026-12-07,Data Analyst,79
+2026-12-07,Data Scientist,129
+2026-12-08,BI Developer,25
+2026-12-08,Business Analyst,109
+2026-12-08,Data Analyst,83
+2026-12-08,Data Scientist,133
+>>>>>>> 3a8f1ef (:wqUpdate job data pipeline and Power BI exports)

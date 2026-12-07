@@ -1,4 +1,20 @@
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Python virtual environment
 venv/
+.venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Raw API data
 data/raw/
+
+# Old and backup databases
+data/jobs_backup.db
+data/jobs_old.db

@@ -8,7 +8,7 @@ from . import export
 
 def main():
 
-    print("\n========== JOBPULSE PIPELINE STARTED ==========")
+    print("========== JOB MARKET TRACKER PIPELINE STARTED ==========")
 
     print("\nSTEP 1: EXTRACTING JOBS")
     extract.main()
@@ -25,7 +25,7 @@ def main():
     print("\nSTEP 5: EXPORTING DATA FOR DASHBOARD")
     export.main()
 
-    print("\n========== JOBPULSE PIPELINE COMPLETED ==========")
+    print("========== JOB MARKET TRACKER PIPELINE COMPLETED ==========")
 
 
 if __name__ == "__main__":
