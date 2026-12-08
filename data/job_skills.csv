@@ -26,7 +26,6 @@ job_id,title,company,role,skill
 5986481125,Data Analyst,Lloyds Bank,Data Analyst,ETL
 5994074692,SC Business Intelligence Analyst,ExxonMobil,BI Developer,Business Intelligence
 5993036576,BUSINESS INTELLIGENCE ANALYST II,TE Connectivity,BI Developer,Business Intelligence
-5992088766,SR BUSINESS INTELLIGENCE ANALYST,TE Connectivity,BI Developer,Business Intelligence
 5991346251,Business Performance & Analytics Analyst,Amgen,Data Analyst,Business Intelligence
 5990729341,Analyst - Tech Ops Business Intelligence,United Airlines,BI Developer,Business Intelligence
 5990725466,"Business Analyst II, SPTO Tools, Systems and Automation",Amazon,Business Analyst,Business Intelligence
@@ -62,13 +61,6 @@ job_id,title,company,role,skill
 5991074581,Senior Data Scientist,Oceaneering,Data Scientist,Machine Learning
 5991074417,Data Scientist,People Prime Worldwide,Data Scientist,Machine Learning
 5991062817,"Data Engineer I, ISS Central Science and Analytics",ADCI - Karnataka,Data Analyst,Deep Learning
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,Python
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,SQL
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,Statistics
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,Machine Learning
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,TensorFlow
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,PyTorch
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,Scikit-learn
 5990448191,Data Scientist - Agentic AI Developer,Versatile.club,Data Scientist,AWS
 5990448192,"Senior Data Scientist - GenAI, AWS Bedrock and Databricks",Versatile.club,Data Scientist,AWS
 5990448079,Senior Data Scientist,Durapid Technologies Pvt Ltd,Data Scientist,Machine Learning
