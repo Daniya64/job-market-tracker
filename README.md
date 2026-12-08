@@ -1,217 +1,316 @@
-# Job Market Tracker
+# 📊 JobPulse – Live Job Market Tracker
 
-A Python-based job market analysis project that collects job postings from multiple sources, cleans and standardizes the data, extracts required skills, and analyzes job-market trends.
+An automated data analytics project that tracks job opportunities in India using the Adzuna API, Python, SQLite, GitHub Actions and Power BI.
 
-## Project Overview
+## 📌 Project Overview
 
-The Job Market Tracker collects job listings from different job platforms and processes them into a structured dataset. The project focuses on understanding job-market demand, identifying popular technical skills, analyzing salary information, and exploring job opportunities across roles and locations.
+JobPulse is a data analytics project designed to collect, process and analyse job market data in India.
 
-## Technologies Used
+The project tracks job postings across four major roles:
 
-- **Python** – Data extraction and processing
-- **Pandas** – Data cleaning and manipulation
-- **REST APIs** – Job data collection
-- **Adzuna API** – Job listings
-- **Arbeitnow API** – Job listings
-- **Remotive API** – Remote job listings
-- **Regex** – Skill extraction
-- **Git & GitHub** – Version control
+- Data Analyst
+- Business Analyst
+- Data Scientist
+- Power BI Developer
 
-## Data Sources
+It collects job information through the Adzuna API, processes the data using Python, stores it in an SQLite database and generates CSV files for Power BI visualization.
 
-| Source | Description |
+GitHub Actions automates the data pipeline through scheduled daily executions, helping track changes in job postings over time.
+
+## 🎯 Problem Statement
+
+Job seekers often find it difficult to understand current job market demand, identify frequently required skills, compare opportunities across locations and find salary information.
+
+This project aims to organize job posting data into a structured analytical system to identify job market trends and provide useful insights for students and job seekers.
+
+## 🎯 Project Objectives
+
+- Collect job postings from the Adzuna API.
+- Track selected data-related job roles in India.
+- Clean and transform raw job posting data.
+- Identify important skills mentioned in job descriptions.
+- Store structured job data in SQLite.
+- Automate daily data collection using GitHub Actions.
+- Analyse job demand, locations, salary availability and required skills.
+- Build an interactive Power BI dashboard.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
 |---|---|
-| Adzuna | Job listings through API |
-| Arbeitnow | Job listings through API |
-| Remotive | Remote job listings through API |
+| Python | Data extraction and processing |
+| Pandas | Data cleaning and transformation |
+| Adzuna API | Job data collection |
+| SQLite | Database storage |
+| SQL | Data querying and analysis |
+| GitHub Actions | Daily pipeline automation |
+| Power BI | Interactive dashboard |
+| Git & GitHub | Version control and project hosting |
 
-## Project Structure
+## 🏗️ Project Architecture
+
+Adzuna API  
+↓  
+Python ETL Pipeline  
+↓  
+Data Cleaning and Transformation  
+↓  
+Skills Extraction  
+↓  
+SQLite Database  
+↓  
+CSV Export  
+↓  
+Power BI Dashboard
+
+GitHub Actions automatically triggers the Python pipeline on a scheduled basis.
+
+## 📂 Project Structure
 
 ```text
 job-market-tracker/
 │
-├── src/
-│   ├── __init__.py
-│   ├── extract.py
-│   ├── transform.py
-│   └── skills.py
+├── .github/
+│   └── workflows/
+│       └── daily.yml
+│
+├── dashboard/
+│   └── job_tracker.pbix
 │
 ├── data/
-│   ├── raw/
-│   ├── clean_jobs.csv
-│   └── job_skills.csv
+│   ├── export/
+│   │   ├── jobs.csv
+│   │   ├── job_skills.csv
+│   │   └── daily_snapshot.csv
+│   │
+│   └── jobs.db
+│
+├── docs/
+│   └── screenshots/
+│
+├── sql/
+│   ├── schema.sql
+│   └── analysis.sql
+│
+├── src/
+│   ├── extract.py
+│   ├── transform.py
+│   ├── skills.py
+│   ├── load.py
+│   ├── export.py
+│   └── pipeline.py
 │
 ├── .gitignore
-├── requirements.txt
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
-*Note: The `data/` directory is kept locally and may not be fully tracked on GitHub, depending on `.gitignore` settings.*
+## ⚙️ Data Collection
 
-## Work Completed
+The project uses the Adzuna API to collect job postings from India.
 
-### 1. Job Data Extraction
+### Target Job Roles
 
-- Integrated three job APIs: Adzuna, Arbeitnow, and Remotive.
-- Collected job listings from multiple sources.
-- Combined the extracted records into a common dataset.
-- Stored raw job data in JSON format.
+- Data Analyst
+- Business Analyst
+- Data Scientist
+- Power BI Developer
 
-### 2. Data Cleaning and Transformation
+### Target Locations
 
-- Removed duplicate job records using job IDs and job details.
-- Standardized job titles into categories:
-  - Data Analyst
-  - Business Analyst
-  - Data Scientist
-  - Data Engineer
-  - BI Developer
-  - Other
-- Standardized city names, including Bangalore to Bengaluru and Gurgaon to Gurugram.
-- Classified experience levels as Fresher/Junior, Senior, or Not specified.
-- Handled missing salary information.
-- Converted salary values into LPA for analysis, assuming the source amounts represent annual INR salaries.
-- Calculated average salary using minimum and maximum salary values.
-- Identified potential salary outliers.
+- Hyderabad
+- Bengaluru
+- Pune
+- Chennai
+- Mumbai
+- Delhi NCR
 
-### 3. Skill Extraction
+The collected job information includes available details such as job title, company, location, description, salary information, posting date and job URL.
 
-- Created a skill extraction module using Python regular expressions.
-- Extracted technical and analytical skills from available job descriptions.
-- Used word-boundary matching to reduce incorrect matches.
-- Generated a separate job-skills dataset.
+## 🔄 ETL Process
 
-**Important:** Some job descriptions are shortened previews. Skill analysis is therefore based on the description text available from the APIs, not necessarily the complete job posting.
+### 1. Extract
 
-## Current Dataset Summary
+- Connect to the Adzuna API.
+- Retrieve job postings for the selected roles.
+- Save raw API responses locally.
 
-| Metric | Result |
-|---|---:|
-| Raw job records | 534 |
-| Cleaned job records | 505 |
-| Duplicate records removed | 29 |
-| Extracted job-skill records | 233 |
-| Unique skills identified | 29 |
-| Jobs with salary information | 34 |
+### 2. Transform
 
-### Job Role Distribution
+- Clean job titles and text fields.
+- Handle missing values.
+- Remove duplicate job postings.
+- Standardize relevant fields.
+- Extract skills from job descriptions.
+- Prepare structured datasets.
 
-| Job Role | Jobs |
-|---|---:|
-| Other | 355 |
-| Data Engineer | 42 |
-| Data Analyst | 36 |
-| Business Analyst | 35 |
-| BI Developer | 22 |
-| Data Scientist | 15 |
+### 3. Load
 
-### Experience Level Distribution
+- Store processed job records in SQLite.
+- Maintain job and skill information.
+- Update daily snapshots for tracking job market changes.
 
-| Experience Level | Jobs |
-|---|---:|
-| Not specified | 281 |
-| Senior | 214 |
-| Fresher/Junior | 10 |
+### 4. Export
 
-### City Distribution
+Generate CSV files for dashboard analysis:
 
-| City | Jobs |
-|---|---:|
-| Not specified | 209 |
-| Bengaluru | 111 |
-| Other | 44 |
-| Hyderabad | 42 |
-| Pune | 40 |
-| Chennai | 25 |
-| Mumbai | 25 |
-| Gurugram | 9 |
+- `jobs.csv`
+- `job_skills.csv`
+- `daily_snapshot.csv`
 
-### Salary Analysis
+## 🗄️ Database
 
-- Jobs with salary information: 34 out of 505 (6.73%).
-- Jobs without salary information: 93.27%.
-- Average salary midpoint: 15.71 LPA.
-- Median salary midpoint: 11 LPA.
-- Minimum salary midpoint: 1.1 LPA.
-- Maximum salary midpoint: 50 LPA.
-- Potential salary outliers identified: 0.
+SQLite is used to store structured job market information.
 
-*Salary figures are converted using the assumption that source salary amounts represent annual INR. The source data inspected so far does not explicitly establish the currency or pay period, so this assumption should be verified before treating the figures as confirmed.*
+The database supports:
 
-## Top Skills Identified
+- Job posting records.
+- Extracted job skills.
+- Daily job market snapshots.
 
-| Skill | Job-Skill Matches |
-|---|---:|
-| Power BI | 43 |
-| SQL | 32 |
-| Data Engineering | 23 |
-| ETL | 16 |
-| Machine Learning | 15 |
-| Python | 14 |
-| Data Visualization | 12 |
-| Data Analysis | 12 |
-| Azure | 10 |
-| AWS | 8 |
+SQL queries are used to analyse job demand, skills and salary-related information.
 
-## Data Quality Summary
+## 📊 Power BI Dashboard
 
-| Check | Result |
-|---|---:|
-| Total raw records | 534 |
-| Total cleaned records | 505 |
-| Duplicates removed | 29 |
-| Missing salary information | 93.27% |
-| Jobs categorized as Other | 70.30% |
-| Experience not specified | 55.64% |
-| Salary outliers | 0 |
+The project includes an interactive Power BI dashboard with four analytical pages.
 
-## Project Progress
+### Page 1 – Overview
 
-- [x] Project setup and environment configuration
-- [x] Job API integration
-- [x] Raw job data extraction
-- [x] Multi-source data collection
-- [x] Data cleaning and deduplication
-- [x] Job role standardization
-- [x] Experience-level classification
-- [x] City standardization
-- [x] Salary cleaning and LPA conversion
-- [x] Skill extraction
-- [ ] SQL database integration
-- [ ] Job-market analysis
-- [ ] AWS cloud integration
-- [ ] Interactive dashboard
-- [ ] Final documentation and deployment
+- Active job openings by role.
+- Top hiring companies.
+- Jobs with salary information.
+- Overall job market overview.
 
-## Upcoming Work
+### Page 2 – Skills Analysis
 
-1. Store and query cleaned job data using SQL.
-2. Perform job-market analysis to identify role and skill demand.
-3. Integrate AWS services for cloud-based data storage and querying.
-4. Build an interactive dashboard to present job-market insights.
-5. Complete project documentation and deployment.
+- Frequently required skills.
+- Skill demand across job postings.
+- Comparison of important technical skills.
 
-## Project Goal
+### Page 3 – Salary & Experience Analysis
 
-To develop an end-to-end job-market tracking and analysis pipeline that transforms raw job listings into useful insights about job roles, required skills, salaries, experience levels, and hiring trends.
+- Jobs with salary information by city.
+- Salary availability.
+- Experience-level distribution.
 
+### Page 4 – Company Analysis
 
-Note: New Jobs Today may initially match Total Jobs
-after a database reset. It will reflect daily additions
-correctly as new daily snapshots accumulate.
+- Top companies by job postings.
+- Active job opportunities.
+- Company-level job market analysis.
 
+Dashboard screenshots will be added to the repository.
 
+## 🤖 Automation with GitHub Actions
 
-count    349.000000
-mean     497.968481
-std       24.803518
-min      117.000000
-25%      500.000000
-50%      500.000000
-75%      500.000000
-max      500.000000
-Name: description, dtype: float64
+GitHub Actions is used to automate the data pipeline.
 
-salary_is_predicted
-0    562
-Name: count, dtype: int64
+The scheduled workflow:
+
+1. Runs the Python pipeline.
+2. Collects updated job postings.
+3. Cleans and transforms the data.
+4. Updates the SQLite database.
+5. Generates updated CSV exports.
+6. Commits and pushes changes when there are tracked updates.
+
+This reduces the need to execute the entire pipeline manually every day.
+
+## 🚀 How to Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Daniya64/job-market-tracker.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd job-market-tracker
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the environment
+
+Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Configure API credentials
+
+Create a `.env` file in the project root and add your Adzuna API credentials using the environment variable names expected by `src/extract.py`.
+
+Do not upload your `.env` file to GitHub.
+
+### 7. Run the pipeline
+
+```bash
+python -m src.pipeline
+```
+
+The pipeline processes job data and updates the database and dashboard export files.
+
+## 📈 Key Insights
+
+Weekly insights will be added after collecting and validating multiple days of job market data.
+
+The analysis will focus on:
+
+- Job demand across tracked roles.
+- Locations with more job opportunities.
+- Frequently required skills.
+- Salary availability across postings.
+- Changes in job posting activity over time.
+
+All findings will be described as insights from the tracked sample, not as a complete representation of the Indian job market.
+
+## ⚠️ Limitations
+
+- The analysis depends on job postings available through the Adzuna API.
+- Some job postings may not include salary information.
+- Job descriptions may be incomplete or truncated.
+- Skill extraction depends on the available description text and predefined skill keywords.
+- The tracked sample may not represent the entire Indian job market.
+- Power BI data needs to be refreshed after the exported CSV files are updated.
+
+## 🔮 Future Improvements
+
+- Integrate additional job data sources.
+- Improve skill extraction using NLP techniques.
+- Add more job roles and locations.
+- Improve salary analysis.
+- Develop a Streamlit-based application.
+- Add more advanced job market trend analysis.
+
+## 👩‍💻 Author
+
+**Daniya Tabassum**
+
+B.Tech Computer Science and Engineering
+
+Interested in Data Analytics, Python, SQL and Business Intelligence.
+
+## ⭐ Acknowledgements
+
+- [Adzuna API](https://developer.adzuna.com/) – Job posting data.
+- [Microsoft Power BI](https://powerbi.microsoft.com/) – Data visualization.
+- [GitHub Actions](https://docs.github.com/en/actions) – Workflow automation.
+
+---
+
+If you find this project useful, consider giving the repository a ⭐.
+
