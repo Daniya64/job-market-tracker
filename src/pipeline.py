@@ -22,10 +22,10 @@ def main():
     print("\nSTEP 4: LOADING DATA INTO DATABASE")
     load.main()
 
-    print("\nSTEP 5: EXPORTING DATA FOR DASHBOARD")
+    print("\nSTEP 5: EXPORTING POWER BI DATA")
     export.main()
 
-    print("========== JOB MARKET TRACKER PIPELINE COMPLETED ==========")
+    print("\n========== JOB MARKET TRACKER PIPELINE COMPLETED ==========")
 
 
 if __name__ == "__main__":

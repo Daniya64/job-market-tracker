@@ -1,40 +1,40 @@
 
 import pandas as pd
 import re
-import json
-import glob
-import sqlite3
 from pathlib import Path
 
 
+# Technical and data-related skills
 SKILLS = [
-    "Advanced Excel",
-    "Power BI",
-    "Business Intelligence",
-    "PostgreSQL",
-    "JavaScript",
-    "Scikit-learn",
-    "Google Cloud",
-    "Data Warehousing",
     "Python",
     "SQL",
     "Excel",
+    "Advanced Excel",
+    "Power BI",
     "Tableau",
     "Looker",
     "Qlik",
     "Java",
+    "JavaScript",
     "C++",
     "C#",
+    "PostgreSQL",
     "MySQL",
     "MongoDB",
     "AWS",
     "Azure",
+    "Google Cloud",
     "ETL",
+    "Data Warehousing",
+    "Business Intelligence",
     "Statistics",
+    "Machine Learning",
+    "Deep Learning",
     "Pandas",
     "NumPy",
     "TensorFlow",
     "PyTorch",
+    "Scikit-learn",
     "Spark",
     "Hadoop",
     "Git",
@@ -47,145 +47,120 @@ SKILLS = [
 ]
 
 
-def extract_skills(description):
+def extract_skills(title, description):
+
+    if pd.isna(title):
+        title = ""
 
     if pd.isna(description):
         description = ""
 
-    text = str(description).lower()
-    found = []
+    # Combine job title and description
+    text = f"{title} {description}".lower()
+
+    found_skills = []
 
     for skill in SKILLS:
+
         pattern = r"(?<!\w)" + re.escape(skill.lower()) + r"(?!\w)"
 
         if re.search(pattern, text):
-            if skill == "Excel" and "Advanced Excel" in found:
-                continue
+            found_skills.append(skill)
 
-            found.append(skill)
-
-    return found
+    return found_skills
 
 
 def main():
 
-    raw_files = sorted(glob.glob("data/raw/jobs_*.json"))
+    input_file = Path("data/clean_jobs.csv")
+    output_file = Path("data/job_skills.csv")
 
-    if not raw_files:
-        raise FileNotFoundError("No raw JSON files found.")
+    # Check input file
+    if not input_file.exists():
+        raise FileNotFoundError(
+            f"Input file not found: {input_file}"
+        )
 
-    print("Raw files found:", len(raw_files))
+    # Read cleaned job data
+    df = pd.read_csv(input_file, dtype={"job_id": str})
 
-    frames = []
+    print("Total jobs:", len(df))
 
-    for file in raw_files:
-        with open(file, encoding="utf-8") as f:
-            data = json.load(f)
-
-        frame = pd.json_normalize(data)
-        frames.append(frame)
-
-    raw = pd.concat(frames, ignore_index=True)
-
-    raw = raw.rename(columns={"id": "job_id"})
-    raw["job_id"] = raw["job_id"].astype(str)
-
-    raw = raw.drop_duplicates(
-        subset="job_id",
-        keep="last"
+    # Extract skills from title and description
+    df["skills_extracted"] = df.apply(
+        lambda row: extract_skills(
+            row.get("title", ""),
+            row.get("description", "")
+        ),
+        axis=1
     )
 
-    # Read existing database job IDs and role information
-    con = sqlite3.connect("data/jobs.db")
-
-    db_jobs = pd.read_sql(
-        "SELECT job_id, role_clean FROM jobs",
-        con
-    )
-
-    con.close()
-
-    db_jobs["job_id"] = db_jobs["job_id"].astype(str)
-
-    eligible_ids = set(db_jobs["job_id"])
-
-    role_map = dict(
-        zip(db_jobs["job_id"], db_jobs["role_clean"])
-    )
-
-    # Include current cleaned jobs, including newly fetched jobs
-    clean_file = Path("data/clean_jobs.csv")
-
-    if clean_file.exists():
-        clean = pd.read_csv(clean_file, dtype={"job_id": str})
-
-        eligible_ids.update(clean["job_id"].dropna())
-
-        if "role_clean" in clean.columns:
-            role_map.update(
-                dict(zip(clean["job_id"], clean["role_clean"]))
-            )
-
-    # Only process raw jobs that belong to the database
-    # or the current cleaned dataset
-    raw = raw[raw["job_id"].isin(eligible_ids)].copy()
-
-    print("Unique raw jobs:", len(raw))
-
-    print("Eligible jobs with descriptions:", len(raw))
-
+    # Create job-skill records
     records = []
 
-    for _, row in raw.iterrows():
+    for index, row in df.iterrows():
 
-        description = row.get("description", "")
-        detected = extract_skills(description)
+        for skill in row["skills_extracted"]:
 
-        for skill in detected:
             records.append({
-                "job_id": row["job_id"],
+                "job_id": row["job_id"] if "job_id" in df.columns else index,
                 "title": row.get("title", ""),
-                "company": row.get("company.display_name", "Unknown"),
-                "role": role_map.get(row["job_id"], "Unknown"),
+                "company": row.get("company", ""),
+                "role": row.get("role_clean", "Unknown"),
                 "skill": skill
             })
 
     skills_df = pd.DataFrame(
         records,
-        columns=["job_id", "title", "company", "role", "skill"]
+        columns=[
+            "job_id",
+            "title",
+            "company",
+            "role",
+            "skill"
+        ]
     )
 
+    # Remove duplicate job-skill combinations
     skills_df = skills_df.drop_duplicates(
         subset=["job_id", "skill"]
     )
 
-    Path("data").mkdir(exist_ok=True)
+    # Save output
+    output_file.parent.mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
-    skills_df.to_csv("data/job_skills.csv", index=False)
-
-    # Save IDs separately, including jobs where no skills were detected.
-    processed = pd.DataFrame({
-        "job_id": raw["job_id"].drop_duplicates()
-    })
-
-    processed.to_csv(
-        "data/skill_reprocessed_ids.csv",
+    skills_df.to_csv(
+        output_file,
         index=False
     )
 
     print("\n========== SKILL EXTRACTION REPORT ==========")
-    print("Jobs reprocessed:", len(processed))
-    print("Jobs with detected skills:", skills_df["job_id"].nunique())
-    print("Skill records generated:", len(skills_df))
-    print("Unique skills:", skills_df["skill"].nunique())
+
+    print("Total jobs processed:", len(df))
+    print("Total job-skill records:", len(skills_df))
+    print("Unique skills found:", skills_df["skill"].nunique())
+
+    print("\nJobs with detected skills:")
+    print(skills_df["job_id"].nunique())
+
+    print("\nTop 15 Skills:")
 
     if not skills_df.empty:
-        print("\nTop 15 skills:")
-        print(skills_df["skill"].value_counts().head(15).to_string())
+        print(
+            skills_df["skill"]
+            .value_counts()
+            .head(15)
+            .to_string()
+        )
+    else:
+        print("No skills detected.")
 
-    print("\nSaved: data/job_skills.csv")
-    print("Saved: data/skill_reprocessed_ids.csv")
+    print("\nSaved successfully:", output_file)
 
 
 if __name__ == "__main__":
     main()
+

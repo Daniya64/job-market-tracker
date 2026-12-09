@@ -1,349 +1,149 @@
 job_id,title,company,role,skill
-5980626606,Lead QA Engineer Data Warehouse,Weekday AI,Other,Data Warehousing
-5980611449,Senior Data Analyst,dentsu,Data Analyst,Power BI
-5980611449,Senior Data Analyst,dentsu,Data Analyst,SQL
-5980463476,Data Analytics 4,U.S. Bank,Other,Excel
-5981952486,Back End Python and Automation Testing – Pune,FIS Capital Markets,Other,Python
-5981952302,Business Intelligence Analyst - US shifts,Workplace Options,Other,Business Intelligence
-5981933755,FileNet & DOJO Developer,CGI,Other,Java
-5974800584,Data Engineer - Offshore,"NTT America, Inc.",Data Engineer,Azure
-5973691102,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Power BI
-5973691102,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Business Intelligence
-5973691102,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Data Warehousing
-5973691102,"Power BI - Mgr, Software Development",IQVIA,BI Developer,SQL
-5973691102,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Tableau
-5973691102,"Power BI - Mgr, Software Development",IQVIA,BI Developer,ETL
-5973691098,Power BI Developer,IQVIA,BI Developer,Power BI
-5973691098,Power BI Developer,IQVIA,BI Developer,Tableau
-5983734064,Data Analyst,Smiths Detection,Data Analyst,Power BI
-5983734064,Data Analyst,Smiths Detection,Data Analyst,SQL
-5983568755,Product Owner II,Allegis Global Solutions,Other,Business Intelligence
-5983504804,Senior Data Analyst,Weekday AI,Data Analyst,Advanced Excel
-5983504804,Senior Data Analyst,Weekday AI,Data Analyst,Power BI
-5983504804,Senior Data Analyst,Weekday AI,Data Analyst,SQL
-5983286447,AWS - Snowflake Developer,HTC Global Services,Other,AWS
-5983286324,Data Engineer,People Prime Worldwide,Data Engineer,Google Cloud
-5983286324,Data Engineer,People Prime Worldwide,Data Engineer,Python
-5983286324,Data Engineer,People Prime Worldwide,Data Engineer,ETL
-5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,Power BI
-5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,SQL
-5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,AWS
-5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,Azure
-5983286297,Data Analyst – Power BI_106593,MyCareernet,Data Analyst,ETL
-5983247990,Senior Data Operations Analyst,Weekday AI,Other,Business Intelligence
-5983007183,Specialist - Data Engineering,LTM,Data Engineer,Tableau
-5982738631,Deputy Unit Manager - Operations and Service,Bajaj Finance,Other,SQL
-5982738631,Deputy Unit Manager - Operations and Service,Bajaj Finance,Other,AWS
-5982738631,Deputy Unit Manager - Operations and Service,Bajaj Finance,Other,ETL
-5982738365,Assistant Manager,EXL,Other,Looker
-5982735897,PHP Laravel Developer,Kaapro Management Solutions,Other,Business Intelligence
-5982735897,PHP Laravel Developer,Kaapro Management Solutions,Other,MySQL
-5982733821,Unit Manager - Operations and Service/Senior Unit Manager - Operations and Service,Bajaj Finance,Other,SQL
-5982733821,Unit Manager - Operations and Service/Senior Unit Manager - Operations and Service,Bajaj Finance,Other,AWS
-5982732567,Sr Data Analyst,Target,Data Analyst,Business Intelligence
-5982730148,"Data Bank Executive For Consultant - Raipur , Chhattisgarh",Vinayak Outsourcing Works,Other,SQL
-5982730148,"Data Bank Executive For Consultant - Raipur , Chhattisgarh",Vinayak Outsourcing Works,Other,MySQL
-5982719604,Cluster Manager - Operations and Service/Senior Cluster Manager - Operations and Service,Bajaj Finance,Other,Data Warehousing
-5982719604,Cluster Manager - Operations and Service/Senior Cluster Manager - Operations and Service,Bajaj Finance,Other,SQL
-5982719604,Cluster Manager - Operations and Service/Senior Cluster Manager - Operations and Service,Bajaj Finance,Other,AWS
-5982719604,Cluster Manager - Operations and Service/Senior Cluster Manager - Operations and Service,Bajaj Finance,Other,ETL
-5982717964,Deputy Manager - Operations and Service,Bajaj Finance,Other,SQL
-5982717964,Deputy Manager - Operations and Service,Bajaj Finance,Other,AWS
-5982438950,Data Analyst,IBM,Data Analyst,Business Intelligence
-5981957610,Senior Data Analyst,dentsu,Data Analyst,Power BI
-5981957610,Senior Data Analyst,dentsu,Data Analyst,SQL
-5981945337,"Data Engineer I, CMT",Amazon,Data Engineer,Business Intelligence
-5981945337,"Data Engineer I, CMT",Amazon,Data Engineer,AWS
-5981945263,Group Data Engineer II,DP World,Data Engineer,ETL
-5981944934,Data Engineer – Informatica Developer,MM Staffing & Career Consultants,Data Engineer,ETL
-5981930757,Data Engineer (SQL and DAX),Highrise Solutions LLP,Data Engineer,SQL
-5981922896,"Senior Analytics Engineer, FinOps Reporting",Bentley Systems India,Other,Power BI
-5981789126,Databricks Developer,VY SYSTEMS PRIVATE LIMITED,Other,Azure
-5981789121,Data Engineering,VY SYSTEMS PRIVATE LIMITED,Data Engineer,ETL
-5981789119,data engineer,VY SYSTEMS PRIVATE LIMITED,Data Engineer,ETL
-5980909770,BI Developer,Supplier.io,BI Developer,Power BI
-5980909770,BI Developer,Supplier.io,BI Developer,Business Intelligence
-5980904178,Data Architect Lead,Jobgether,Other,Business Intelligence
-5980904178,Data Architect Lead,Jobgether,Other,Azure
-5980745145,Data Engineer,VY SYSTEMS PRIVATE LIMITED,Data Engineer,SQL
-5980717962,Data engineer,Wissen Technology,Data Engineer,SQL
-5980717962,Data engineer,Wissen Technology,Data Engineer,ETL
-5980717962,Data engineer,Wissen Technology,Data Engineer,Spark
-5983504796,ETL Developer - IBM DataStage,Weekday AI,Other,SQL
-5983504796,ETL Developer - IBM DataStage,Weekday AI,Other,ETL
-5983504811,Business Analyst,Weekday AI,Business Analyst,SQL
-5983448707,QA Automation - Manager,State Street,Other,AWS
-5983403886,Technical Consultant,Weekday AI,Other,Java
-5983333856,Business Analyst,Flexing It,Business Analyst,Python
-5983333856,Business Analyst,Flexing It,Business Analyst,SQL
-5983331150,"Business Analyst II, SPTO Tools, Systems and Automation",Amazon Dev Center India - Hyderabad,Business Analyst,Business Intelligence
-5983038159,Head of Digital Omnichannel,Chalhoub Group,Other,Excel
-5983007403,Engineering Manager,ascendion,Other,React
-5983007195,Workday Techno - Functional,LTM,Other,Business Intelligence
-5982732226,Urgent Job Opening For Vb.net Developers,Prajakta Jobs,Other,JavaScript
-5982732226,Urgent Job Opening For Vb.net Developers,Prajakta Jobs,Other,SQL
-5982732226,Urgent Job Opening For Vb.net Developers,Prajakta Jobs,Other,C#
-5982729986,"Full stack Engineer, AS",Deutsche Bank,Other,Google Cloud
-5982729986,"Full stack Engineer, AS",Deutsche Bank,Other,Java
-5982729986,"Full stack Engineer, AS",Deutsche Bank,Other,React
-5982722898,"Full stack Engineer Lead, AVP",Deutsche Bank,Other,Google Cloud
-5982722898,"Full stack Engineer Lead, AVP",Deutsche Bank,Other,Java
-5982722898,"Full stack Engineer Lead, AVP",Deutsche Bank,Other,React
-5982605981,"Technical Product Manager – Generative AI (LLM, RAG & AI Agents)",Techdome,Other,Azure
-5982605928,"Associate Professional, Software Engineering",Cargill,Other,Python
-5982605928,"Associate Professional, Software Engineering",Cargill,Other,SQL
-5982437811,Python Testing with ETL,Cognizant,Other,Python
-5982437811,Python Testing with ETL,Cognizant,Other,ETL
-5982437771,Applications Support Analyst,Citigroup,Other,Business Intelligence
-5982300459,Dot Net Core Full Stack Tech Lead,Talent Triumph Infotech Private Limited,Other,SQL
-5982300459,Dot Net Core Full Stack Tech Lead,Talent Triumph Infotech Private Limited,Other,Azure
-5982300459,Dot Net Core Full Stack Tech Lead,Talent Triumph Infotech Private Limited,Other,React
-5981956994,Avaloq tester,Synpulse,Other,SQL
-5981952761,"Sr Software Engineer (5-8years into Selenium,Katalon)",Global Payment Holding Company,Other,C#
-5983879609,Machine Learning Engineer,lykora consulting services private limited,Other,Scikit-learn
-5983879609,Machine Learning Engineer,lykora consulting services private limited,Other,TensorFlow
-5983879609,Machine Learning Engineer,lykora consulting services private limited,Other,PyTorch
-5983879622,Senior AI Developer / GenAI Engineer,LTM,Other,Python
-5983879622,Senior AI Developer / GenAI Engineer,LTM,Other,Azure
-5983876116,AI & Python Backend Engineer,Beyond Border Consultants,Other,Python
-5983333581,Software Development Engineer II,Amazon Web Services ,Other,AWS
-5983286373,Principal AI/ML Architect,Egen,Other,Google Cloud
-5983286290,"Data Architect (Data Science, 5-7 yrs)",Archer,Other,AWS
-5983169087,Lead Software Engineer - Python - GenAI,JPMorgan Chase,Other,Python
-5983007435,Senior Specialist - Software Engineering,LTM,Other,Python
-5983007435,Senior Specialist - Software Engineering,LTM,Other,Java
-5983007435,Senior Specialist - Software Engineering,LTM,Other,Spark
-5983007335,Sr. Python Developer,Emerson,Other,PostgreSQL
-5983007335,Sr. Python Developer,Emerson,Other,Python
-5983007335,Sr. Python Developer,Emerson,Other,SQL
-5983007335,Sr. Python Developer,Emerson,Other,MySQL
-5982731687,Software Engineer - Data,IMC,Other,Python
-5982731687,Software Engineer - Data,IMC,Other,Java
-5982731687,Software Engineer - Data,IMC,Other,Spark
-5982731687,Software Engineer - Data,IMC,Other,Hadoop
-5982731526,Data Engineer,MM Staffing & Career Consultants,Data Engineer,Spark
-5982729044,Senior Full Stack Developer,Highrise Solutions LLP,Other,Docker
-5982729044,Senior Full Stack Developer,Highrise Solutions LLP,Other,Node.js
-5982726974,Data Metrics Architect - Assistant Manager,Renault Group,Other,Google Cloud
-5982724261,Senior Microsoft Fabric Data Engineer (On Contract),Westernacher Consulting,Data Engineer,Power BI
-5982724261,Senior Microsoft Fabric Data Engineer (On Contract),Westernacher Consulting,Data Engineer,SQL
-5982732872,Power BI Administrator (SE/SSE),Highrise Solutions LLP,BI Developer,SQL
-5982732872,Power BI Administrator (SE/SSE),Highrise Solutions LLP,BI Developer,ETL
-5982724642,Sr. Powerbi Developer,MM Staffing & Career Consultants,BI Developer,Power BI
-5982438343,Analyst - Automation,Eaton Corporation,Other,Power BI
-5981947366,Manager,EXL,Other,Power BI
-5981945144,Sr. Data Engineer,Avantor,Data Engineer,ETL
-5981943556,"Specialist, Software Engineering (FinOps)",MSD,Other,Power BI
-5981943556,"Specialist, Software Engineering (FinOps)",MSD,Other,AWS
-5980919185,Senior-KDNI,BSR & Co,Other,Power BI
-5980919185,Senior-KDNI,BSR & Co,Other,SQL
-5980916118,Graduate Consultant,WSP,Other,Power BI
-5980916118,Graduate Consultant,WSP,Other,SQL
-5980912687,Cluster Manager - Wheels - COE/Senior Cluster Manager - Wheels - COE,Bajaj Finance,Other,Power BI
-5980794581,KNIME Specialist,Bosch Group,Other,Power BI
-5980794581,KNIME Specialist,Bosch Group,Other,Tableau
-5980794581,KNIME Specialist,Bosch Group,Other,ETL
-5979875779,SA1 / Sr. Engg - GTS Build,BSR & Co,Other,Power BI
-5979875779,SA1 / Sr. Engg - GTS Build,BSR & Co,Other,Business Intelligence
-5979861353,BI Full Stack Developer,Jobgether,Other,Power BI
-5979861353,BI Full Stack Developer,Jobgether,Other,Business Intelligence
-5979861353,BI Full Stack Developer,Jobgether,Other,SQL
-5979504406,Lead Power BI Analyst,R Systems,BI Developer,Power BI
-5979101294,Senior Data Engineer,Chalhoub Group,Data Engineer,Excel
-5978653130,Senior Software Engineer,Infinite Computer Solutions,Other,Power BI
-5978631594,Data Quality - KDE Testing (Offshore),Ness Digital Engineering,Other,Power BI
-5978631594,Data Quality - KDE Testing (Offshore),Ness Digital Engineering,Other,SQL
-5978631594,Data Quality - KDE Testing (Offshore),Ness Digital Engineering,Other,Excel
-5978630774,Lead Assistant Manager,EXL,Other,SQL
-5978630774,Lead Assistant Manager,EXL,Other,AWS
-5978298638,Power BI,Cognizant,BI Developer,Power BI
-5978298638,Power BI,Cognizant,BI Developer,Business Intelligence
-5977812100,Power BI Admin,Infosys Limited,BI Developer,Power BI
-5977327941,Manager,EXL,Other,Power BI
-5977327941,Manager,EXL,Other,Python
-5977327941,Manager,EXL,Other,SQL
-5977136553,Financial Analytics Trainer,jk,Other,Advanced Excel
-5977136553,Financial Analytics Trainer,jk,Other,Power BI
-5977136553,Financial Analytics Trainer,jk,Other,SQL
-5977136553,Financial Analytics Trainer,jk,Other,Statistics
-5975856566,Data Platforms Senior Engineer - BI & Reporting,Waters,Other,Power BI
-5975244273,Sr Engineer-Sharepoint Powerplatform,Unisys,Other,Power BI
-5974341148,Senior Portfolio Analyst,Stantec,Other,Power BI
-5974098246,Senior Data Engineer,Whitekraaft Solutions,Data Engineer,Power BI
-5974098246,Senior Data Engineer,Whitekraaft Solutions,Data Engineer,ETL
-5973683249,Data Engineer,Stolt-Nielsen Digital Innovation Centre,Data Engineer,Power BI
-5973683249,Data Engineer,Stolt-Nielsen Digital Innovation Centre,Data Engineer,Python
-5973683249,Data Engineer,Stolt-Nielsen Digital Innovation Centre,Data Engineer,SQL
-5973112236,Manager,EXL,Other,Power BI
-5973096290,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Power BI
-5973096290,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Business Intelligence
-5973096290,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Data Warehousing
-5973096290,"Power BI - Mgr, Software Development",IQVIA,BI Developer,SQL
-5973096290,"Power BI - Mgr, Software Development",IQVIA,BI Developer,Tableau
-5973096290,"Power BI - Mgr, Software Development",IQVIA,BI Developer,ETL
-5973092274,Power BI Developer,IQVIA,BI Developer,Power BI
-5973092274,Power BI Developer,IQVIA,BI Developer,Tableau
-5973088947,Associate - Project Manager,EXL,Other,Power BI
-5973088947,Associate - Project Manager,EXL,Other,Business Intelligence
-5973088947,Associate - Project Manager,EXL,Other,Tableau
-5973086809,Manager - Canada D&A,BSR & Co,Other,ETL
-5972375089,Power BI Intern,Nextgen Digital Solutions,BI Developer,Power BI
-5971872162,Manager - Project Planning & Controls,AtkinsRéalis,Other,Business Intelligence
-5971848750,"ASM, Industrial Engineering",Otis,Other,Power BI
-5971844052,Enterprise SaaS - MSD - CE/CRM - Developer,Zensar Technologies,Other,Azure
-5971684903,Power BI Technical Consultant,Unify Dots,BI Developer,Power BI
-5971684903,Power BI Technical Consultant,Unify Dots,BI Developer,Business Intelligence
-5971684903,Power BI Technical Consultant,Unify Dots,BI Developer,Data Warehousing
-5971684903,Power BI Technical Consultant,Unify Dots,BI Developer,Azure
-5971684903,Power BI Technical Consultant,Unify Dots,BI Developer,ETL
-5971684857,Data Engineering & Agentic AI,Bosch Group,Data Engineer,Power BI
-5971231016,Senior BI Analyst - Power BI & Commercial Analytics,TE Connectivity,BI Developer,Power BI
-5971230123,Cloud Solution Architect - Dynamics 365,Microsoft Corporation,Other,Azure
-5970565507,Manager Analytics,Sigmoid,Other,Power BI
-5970550178,Cloud Solution Architect - Dynamics 365,Microsoft,Other,Azure
-5969969123,Senior Data Engineer,Insight Global,Data Engineer,Azure
-5969969121,Senior Platform Engineer,Insight Global,Other,Azure
-5969969050,Senior Clinical Python Programmer,ICON Clinical Research,Other,Python
-5969793577,Technical Consultant (Microsoft Dynamics CRM),LTM,Other,Azure
-5988282768,"Analyst, Data Engineering",Cardinal Health,Data Engineer,Business Intelligence
-5987452292,Business Intelligence Analyst,CIBC India,Other,Business Intelligence
-5983376476,"Healthcare Data Scientist (Remote, International)",John Snow Labs,Data Scientist,Python
-5983376476,"Healthcare Data Scientist (Remote, International)",John Snow Labs,Data Scientist,Spark
-5988423584,Power BI Developer,Weekday AI,BI Developer,Power BI
-5984919007,"Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",State Street,Data Analyst,Data Warehousing
-5992088766,SR BUSINESS INTELLIGENCE ANALYST,TE Connectivity,Other,Business Intelligence
-5988269070,Business Management-Analyst,JPMorganChase,Other,Excel
-5988268433,Business Analyst III,Thermo Fisher Scientific,Business Analyst,Business Intelligence
-5988184419,Business Analyst,Lokal App,Business Analyst,Spark
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,Scikit-learn
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,Python
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,SQL
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,Statistics
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,TensorFlow
-5990728486,Forward Deployed Data Scientist,SAP,Data Scientist,PyTorch
-5994081949,Data Scientist ( Agentic AI / GenAI Engineer )_Rz,Iassess Consultants,Data Scientist,Python
-5993626747,Senior AI / ML Data Scientist I,The Nielsen Company,Data Scientist,Scikit-learn
-5993626747,Senior AI / ML Data Scientist I,The Nielsen Company,Data Scientist,Python
-5993626747,Senior AI / ML Data Scientist I,The Nielsen Company,Data Scientist,Statistics
-5993626747,Senior AI / ML Data Scientist I,The Nielsen Company,Data Scientist,Pandas
-5993626747,Senior AI / ML Data Scientist I,The Nielsen Company,Data Scientist,NumPy
-5990448192,"Senior Data Scientist - GenAI, AWS Bedrock and Databricks",Versatile.club,Data Scientist,AWS
-5990448191,Data Scientist - Agentic AI Developer,Versatile.club,Data Scientist,AWS
+5994894378,Senior Data Analyst,Weekday AI,Data Analyst,Python
+5994894378,Senior Data Analyst,Weekday AI,Data Analyst,SQL
+5994791839,"Analyst 3, Data Analytics & Business Intelligence","Comcast India Engineering Center I, LLP",Data Analyst,Business Intelligence
+5994788864,"Analyst 2, Data Analytics & Business Intelligence","Comcast India Engineering Center I, LLP",Data Analyst,Business Intelligence
 5993626710,Data Analyst,Smiths Group,Data Analyst,Power BI
-5993596793,Data Operation Analyst,Acme Services Private Limited,Other,Python
-5993596793,Data Operation Analyst,Acme Services Private Limited,Other,SQL
-5993596793,Data Operation Analyst,Acme Services Private Limited,Other,ETL
 5993591976,Data Analyst,Weekday AI,Data Analyst,Business Intelligence
-5993356915,"Senior Financial Analyst, Data Center Finance",Amazon Web Services ,Other,AWS
 5993306788,Lead Data Analyst,EXL,Data Analyst,Python
 5993306788,Lead Data Analyst,EXL,Data Analyst,SQL
 5993306788,Lead Data Analyst,EXL,Data Analyst,Spark
-5992560472,AADC-Industry & Function-AI & Data-Life Sciences-Analyst 5,Accenture,Other,Python
-5992560472,AADC-Industry & Function-AI & Data-Life Sciences-Analyst 5,Accenture,Other,SQL
-5992560472,AADC-Industry & Function-AI & Data-Life Sciences-Analyst 5,Accenture,Other,AWS
-5992560472,AADC-Industry & Function-AI & Data-Life Sciences-Analyst 5,Accenture,Other,Azure
-5992560472,AADC-Industry & Function-AI & Data-Life Sciences-Analyst 5,Accenture,Other,Spark
+5992088617,"Senior Analyst-Data Science (Machine Learning, LLM, GenAI)",American Express,Data Scientist,Machine Learning
 5991344331,"Urgent Job Opening for Data Analyst & Internal Systems Developer,Surat",Kaapro Management Solutions,Data Analyst,Power BI
 5991326046,Senior Data Analyst - - GCP Big query,Capco,Data Analyst,Looker
 5991324443,"Data Analyst, MMF - Insights & Operational Excellence",Novartis,Data Analyst,Python
 5990454870,Lead Data Analyst - Bangalore - Remote,Artech Infosystems Private Limited,Data Analyst,Business Intelligence
 5988869393,Senior Data Analyst,Eurofins GSC IT DC,Data Analyst,Business Intelligence
 5988869388,BI/Data Analyst - Power Platform,Eurofins GSC IT DC,Data Analyst,Business Intelligence
+5988293038,Data Analyst - Power BI & ERP,Aggreko,Data Analyst,Power BI
 5988293038,Data Analyst - Power BI & ERP,Aggreko,Data Analyst,Business Intelligence
 5988099697,Senior Data Analyst (Hyderabad),Sia,Data Analyst,Power BI
-5988099697,Senior Data Analyst (Hyderabad),Sia,Data Analyst,Business Intelligence
 5988099697,Senior Data Analyst (Hyderabad),Sia,Data Analyst,ETL
+5988099697,Senior Data Analyst (Hyderabad),Sia,Data Analyst,Business Intelligence
 5986679731,AI-Augmented Data Analyst,Cognizant,Data Analyst,Business Intelligence
 5986637553,DATA ANALYST,Training Basket,Data Analyst,Excel
 5986633954,Data Analyst,Acme Services Private Limited,Data Analyst,Python
 5986633954,Data Analyst,Acme Services Private Limited,Data Analyst,SQL
 5986633954,Data Analyst,Acme Services Private Limited,Data Analyst,Pandas
 5986633954,Data Analyst,Acme Services Private Limited,Data Analyst,NumPy
-5986481125,Data Analyst,Lloyds Bank,Data Analyst,SQL
-5986481125,Data Analyst,Lloyds Bank,Data Analyst,ETL
+5994907451,Facets Configuration Developer / Facets Business Analyst - Pan India - Hybrid,Trigent Software Private Limited,Business Analyst,SQL
+5994074692,SC Business Intelligence Analyst,ExxonMobil,BI Developer,Business Intelligence
 5993036576,BUSINESS INTELLIGENCE ANALYST II,TE Connectivity,BI Developer,Business Intelligence
 5991346251,Business Performance & Analytics Analyst,Amgen,Data Analyst,Business Intelligence
+5990729341,Analyst - Tech Ops Business Intelligence,United Airlines,BI Developer,Business Intelligence
 5990725466,"Business Analyst II, SPTO Tools, Systems and Automation",Amazon,Business Analyst,Business Intelligence
 5989549926,Business Analyst,Lokal App,Business Analyst,Spark
 5989225523,Business Analyst III,ThermoFisher Scientific,Business Analyst,Business Intelligence
+5995521993,Sr Data Scientist (M.Sc Statistics or PG in Data Science),Axis My India Limited,Data Scientist,Google Cloud
+5995521993,Sr Data Scientist (M.Sc Statistics or PG in Data Science),Axis My India Limited,Data Scientist,Statistics
+5994924159,"Data Scientist (ML models, Python, Statistics)",NielsenIQ,Data Scientist,Python
+5994924159,"Data Scientist (ML models, Python, Statistics)",NielsenIQ,Data Scientist,Statistics
+5994894409,Head of Data Science - ontology,Weekday AI,Data Scientist,Machine Learning
+5994801567,"Sr. Data Scientist, Data Science",Cardinal Health,Data Scientist,Machine Learning
 5994593650,Azure Data Scientist (Azure Machine Learning | Azure Databricks),NeoGenCode Technologies Pvt Ltd,Data Scientist,Python
 5994593650,Azure Data Scientist (Azure Machine Learning | Azure Databricks),NeoGenCode Technologies Pvt Ltd,Data Scientist,Azure
+5994593650,Azure Data Scientist (Azure Machine Learning | Azure Databricks),NeoGenCode Technologies Pvt Ltd,Data Scientist,Machine Learning
 5994081964,Data Scientist / Machine Learning Engineer,Zorba Consulting India,Data Scientist,Python
-5994082067,Agentic AI / GenAI Engineer (Data Scientist)_sh,Iassess Consultants,Data Scientist,Google Cloud
+5994081964,Data Scientist / Machine Learning Engineer,Zorba Consulting India,Data Scientist,Machine Learning
 5994082067,Agentic AI / GenAI Engineer (Data Scientist)_sh,Iassess Consultants,Data Scientist,Python
+5994082067,Agentic AI / GenAI Engineer (Data Scientist)_sh,Iassess Consultants,Data Scientist,Google Cloud
+5993626851,AI / ML Data Scientist II,The Nielsen Company,Data Scientist,Machine Learning
+5993599116,Data Scientist,Vrinda International,Data Scientist,Machine Learning
 5993599057,Senior Data Scientist,Koantek,Data Scientist,Python
 5993599056,Data Scientist,Koantek,Data Scientist,Python
 5993599056,Data Scientist,Koantek,Data Scientist,SQL
 5993599056,Data Scientist,Koantek,Data Scientist,Pandas
-5992549728,AADC-Industry & Function-AI & Data-Life Sciences-Consultant 4,Accenture,Other,Power BI
-5992549728,AADC-Industry & Function-AI & Data-Life Sciences-Consultant 4,Accenture,Other,SQL
-5992549728,AADC-Industry & Function-AI & Data-Life Sciences-Consultant 4,Accenture,Other,Tableau
-5992549728,AADC-Industry & Function-AI & Data-Life Sciences-Consultant 4,Accenture,Other,Spark
+5993539248,Data Scientist I,Novo Nordisk,Data Scientist,Machine Learning
+5992085577,"Data Engineer I, ISS Central Science and Analytics",Amazon,Data Analyst,Deep Learning
 5991321419,Data Scientist / Data Analytics Specialist,Topcoder,Data Scientist,Looker
+5991317158,"Data Engineer I, ISS Central Science and Analytics",Amazon,Data Analyst,Deep Learning
+5991074581,Senior Data Scientist,Oceaneering,Data Scientist,Machine Learning
+5991074417,Data Scientist,People Prime Worldwide,Data Scientist,Machine Learning
+5991062817,"Data Engineer I, ISS Central Science and Analytics",ADCI - Karnataka,Data Analyst,Deep Learning
+5990448079,Senior Data Scientist,Durapid Technologies Pvt Ltd,Data Scientist,Machine Learning
 5990448057,Data Scientist,Zorba Consulting India,Data Scientist,Python
 5990448057,Data Scientist,Zorba Consulting India,Data Scientist,SQL
+5990448057,Data Scientist,Zorba Consulting India,Data Scientist,Machine Learning
 5989806932,Assistant Manager - Data Science and Analytics,JioStar,Data Scientist,Python
 5989549684,KANINI - Data Scientist - Machine Learning,KANINI,Data Scientist,Python
-5989549568,"Data Scientist II, AWS - Quick",Amazon Web Services ,Data Scientist,Business Intelligence
+5989549684,KANINI - Data Scientist - Machine Learning,KANINI,Data Scientist,Machine Learning
+5989549568,"Data Scientist II, AWS - Quick",Amazon Web Services,Data Scientist,AWS
+5989549568,"Data Scientist II, AWS - Quick",Amazon Web Services,Data Scientist,Business Intelligence
 5989463071,KANINI - Lead Data Scientist - Artificial Intelligence/Machine Learning,KANINI,Data Scientist,Python
-5989444868,Data Science Associate - AI/ML,Farmers for Forests ,Data Scientist,Python
-5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Power BI
-5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Scikit-learn
+5989463071,KANINI - Lead Data Scientist - Artificial Intelligence/Machine Learning,KANINI,Data Scientist,Machine Learning
+5989463071,KANINI - Lead Data Scientist - Artificial Intelligence/Machine Learning,KANINI,Data Scientist,Deep Learning
+5989444868,Data Science Associate - AI/ML,Farmers for Forests,Data Scientist,Python
+5989444868,Data Science Associate - AI/ML,Farmers for Forests,Data Scientist,Machine Learning
+5989023586,Data Scientist-Artificial Intelligence,IBM,Data Scientist,Machine Learning
+5989023586,Data Scientist-Artificial Intelligence,IBM,Data Scientist,Deep Learning
+5989014756,Data Scientist / Machine Learning Lead,Zorba Consulting India,Data Scientist,Machine Learning
 5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Python
 5988436847,Data Science,Trigent Software Private Limited,Data Scientist,SQL
+5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Power BI
 5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Tableau
 5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Statistics
+5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Machine Learning
 5988436847,Data Science,Trigent Software Private Limited,Data Scientist,TensorFlow
 5988436847,Data Science,Trigent Software Private Limited,Data Scientist,PyTorch
-5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Power BI
-5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Scikit-learn
+5988436847,Data Science,Trigent Software Private Limited,Data Scientist,Scikit-learn
 5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Python
 5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,SQL
+5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Power BI
 5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Tableau
 5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Statistics
+5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Machine Learning
 5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,TensorFlow
 5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,PyTorch
+5988436818,Data Scientist,Trigent Software Private Limited,Data Scientist,Scikit-learn
 5988436821,Data Scientist- Financial Modelling & Analytics,Trigent Software Private Limited,Data Scientist,Python
-5988260711,S&C Global Network - AI - Life Sciences -Data Science Manager,Accenture,Data Scientist,Power BI
+5988279517,Senior Data Scientist,Fractal,Data Scientist,Machine Learning
+5988275048,Senior Data Scientist,Kraft Heinz,Data Scientist,Machine Learning
 5988260711,S&C Global Network - AI - Life Sciences -Data Science Manager,Accenture,Data Scientist,SQL
+5988260711,S&C Global Network - AI - Life Sciences -Data Science Manager,Accenture,Data Scientist,Power BI
 5988260711,S&C Global Network - AI - Life Sciences -Data Science Manager,Accenture,Data Scientist,Tableau
 5988260711,S&C Global Network - AI - Life Sciences -Data Science Manager,Accenture,Data Scientist,Spark
+5987461198,Senior Data Scientist,Microsoft Corporation,Data Scientist,Machine Learning
+5987280794,Data Scientist (AIMLCAD),Rapsys Technologies Pte Ltd.,Data Scientist,Machine Learning
+5987230538,Data Scientist,Siemens Healthineers,Data Scientist,Machine Learning
 5986479767,Senior Data Scientist,EXL,Data Scientist,Python
-5986476393,Data Scientist III,Conduent,Data Scientist,Business Intelligence
-5986472279,Data Scientist II,Conduent,Data Scientist,Business Intelligence
+5986177046,Data Scientist (AIMLCAD),CareersNest,Data Scientist,Machine Learning
 5995403789,Senior Power BI Developer,Papigen,BI Developer,Power BI
 5994790425,2026 : Power Bi Senior Developer & Team Leader || Gurgaon,WM,BI Developer,Power BI
 5994790425,2026 : Power Bi Senior Developer & Team Leader || Gurgaon,WM,BI Developer,Business Intelligence
-5990296008,Power BI Developer,Hitachi Solutions India,BI Developer,Power BI
+5991330544,Power Apps / Power BI Developer,CGI,BI Developer,Power BI
 5990296008,Power BI Developer,Hitachi Solutions India,BI Developer,SQL
-5989022212,MicroStrategy / Power BI Developer,TechBiz Global GmbH,BI Developer,Power BI
-5989022212,MicroStrategy / Power BI Developer,TechBiz Global GmbH,BI Developer,Business Intelligence
-5988281805,Technical Lead – Staff Developer (Power BI),Vena Solutions,BI Developer,Power BI
-5987239994,QNXT/Facets BI Developer (Power BI / Tableau  US Healthcare  Snowflake) - Immediate Joiner,ascendion,BI Developer,Business Intelligence
-5987239994,QNXT/Facets BI Developer (Power BI / Tableau  US Healthcare  Snowflake) - Immediate Joiner,ascendion,BI Developer,SQL
+5990296008,Power BI Developer,Hitachi Solutions India,BI Developer,Power BI
+5988281805,Technical Lead  Staff Developer (Power BI),Vena Solutions,BI Developer,Power BI
+5987239994,QNXT/Facets BI Developer (Power BI / Tableau US Healthcare Snowflake) - Immediate Joiner,ascendion,BI Developer,SQL
+5987239994,QNXT/Facets BI Developer (Power BI / Tableau US Healthcare Snowflake) - Immediate Joiner,ascendion,BI Developer,Power BI
+5987239994,QNXT/Facets BI Developer (Power BI / Tableau US Healthcare Snowflake) - Immediate Joiner,ascendion,BI Developer,Tableau
+5987239994,QNXT/Facets BI Developer (Power BI / Tableau US Healthcare Snowflake) - Immediate Joiner,ascendion,BI Developer,Business Intelligence
 5986280090,Senior Power BI Developer,Kavi India,BI Developer,Power BI
 5986280090,Senior Power BI Developer,Kavi India,BI Developer,Business Intelligence
 5986069952,Power BI Developer,RWS Group,BI Developer,Power BI
+5985835259,Power BI Report Developer - INTL India,Insight Global,BI Developer,SQL
 5985835259,Power BI Report Developer - INTL India,Insight Global,BI Developer,Power BI
 5985835259,Power BI Report Developer - INTL India,Insight Global,BI Developer,Business Intelligence
-5985835259,Power BI Report Developer - INTL India,Insight Global,BI Developer,SQL
 5982726002,Senior Power BI Developer (On Contract),Westernacher Consulting,BI Developer,Power BI
-5981947902,Sr. Data Analyst (Power BI developer ),Highrise Solutions LLP,Data Analyst,Power BI
 5981947902,Sr. Data Analyst (Power BI developer ),Highrise Solutions LLP,Data Analyst,Excel
+5981947902,Sr. Data Analyst (Power BI developer ),Highrise Solutions LLP,Data Analyst,Power BI
+5980303997,Microsoft Power BI Developer,People Prime Worldwide Private Limited,BI Developer,Power BI
 5977346120,Power BI Developer,CAI,BI Developer,Power BI
 5977343305,Senior Power BI Developer,Corpay,BI Developer,Power BI
-5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Power BI
-5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Business Intelligence
-5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Data Warehousing
 5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,SQL
+5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Power BI
 5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,ETL
-5977109850,Power BI Developer,People Prime Worldwide,BI Developer,Power BI
+5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Data Warehousing
+5977136570,Power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Business Intelligence
 5977109850,Power BI Developer,People Prime Worldwide,BI Developer,SQL
+5977109850,Power BI Developer,People Prime Worldwide,BI Developer,Power BI
 5977109850,Power BI Developer,People Prime Worldwide,BI Developer,Tableau
+5974067219,Power BI Developer(12 PM  9 PM),Cutshort Lightning,BI Developer,Power BI
 5970523913,Senior Developer - Power BI,Sapiens,BI Developer,Power BI
-5969016705,power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Power BI
 5969016705,power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,SQL
+5969016705,power BI Developer,VY SYSTEMS PRIVATE LIMITED,BI Developer,Power BI
 5964790096,Senior Power BI Developer & Analytics Engineer,DiligenceVault,Data Analyst,Power BI
+5963466729,Senior Power BI Developer,Metayb Metayb,BI Developer,Power BI
 5962476802,Power BI Developer with Snowflake,Fuzixel Technologies,BI Developer,Power BI
 5962476802,Power BI Developer with Snowflake,Fuzixel Technologies,BI Developer,Business Intelligence
 5962057626,Senior Power BI Developer & Analytics Engineer,DiligenceVault,Data Analyst,Power BI
