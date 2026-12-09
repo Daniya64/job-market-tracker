@@ -9,11 +9,13 @@ today = str(datetime.date.today())
 
 
 def main():
-    jobs = pd.read_csv("data/clean_jobs.csv")
-    skills = pd.read_csv("data/job_skills.csv")
 
-    jobs["job_id"] = jobs["job_id"].astype(str)
-    skills["job_id"] = skills["job_id"].astype(str)
+    jobs = pd.read_csv("data/clean_jobs.csv", dtype={"job_id": str})
+    skills = pd.read_csv("data/job_skills.csv", dtype={"job_id": str})
+    processed = pd.read_csv(
+        "data/skill_reprocessed_ids.csv",
+        dtype={"job_id": str}
+    )
 
     Path("data").mkdir(exist_ok=True)
 
@@ -44,20 +46,29 @@ def main():
         [row + [today, today] for row in rows]
     )
 
-    # Update last seen date for existing jobs
+    # Update last seen date for current jobs
     cur.executemany(
         "UPDATE jobs SET last_seen_date = ? WHERE job_id = ?",
         [(today, j) for j in jobs["job_id"]]
     )
 
-    # Insert extracted skills
+    # Replace skills only for jobs whose descriptions were reprocessed
+    processed_ids = processed["job_id"].dropna().astype(str).tolist()
+
     cur.executemany(
-        """
-        INSERT OR IGNORE INTO job_skills (job_id, skill)
-        VALUES (?, ?)
-        """,
-        skills[["job_id", "skill"]].values.tolist()
+        "DELETE FROM job_skills WHERE job_id = ?",
+        [(job_id,) for job_id in processed_ids]
     )
+
+    # Insert newly extracted skills
+    if not skills.empty:
+        cur.executemany(
+            """
+            INSERT OR IGNORE INTO job_skills (job_id, skill)
+            VALUES (?, ?)
+            """,
+            skills[["job_id", "skill"]].values.tolist()
+        )
 
     # Save today's job market snapshot
     cur.execute(
@@ -80,6 +91,12 @@ def main():
     print("Skills in DB:", cur.execute(
         "SELECT COUNT(*) FROM job_skills"
     ).fetchone()[0])
+
+    print("Jobs with skill records:", cur.execute(
+        "SELECT COUNT(DISTINCT job_id) FROM job_skills"
+    ).fetchone()[0])
+
+    print("Reprocessed jobs:", len(processed_ids))
 
     print("Snapshots:", cur.execute(
         "SELECT COUNT(*) FROM daily_snapshot"
