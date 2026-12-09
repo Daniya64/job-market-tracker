@@ -668,6 +668,9 @@ job_id,skill
 5993626747,Statistics
 5993626747,Pandas
 5993626747,NumPy
+5994081949,Python
+5990448192,AWS
+5990448191,AWS
 5993626710,Power BI
 5993596793,Python
 5993596793,SQL
@@ -686,8 +689,8 @@ job_id,skill
 5991326046,Looker
 5991324443,Python
 5990454870,Business Intelligence
-5988869388,Business Intelligence
 5988869393,Business Intelligence
+5988869388,Business Intelligence
 5988293038,Business Intelligence
 5988099697,Power BI
 5988099697,Business Intelligence
@@ -708,7 +711,6 @@ job_id,skill
 5994593650,Python
 5994593650,Azure
 5994081964,Python
-5994081949,Python
 5994082067,Google Cloud
 5994082067,Python
 5993599057,Python
@@ -720,8 +722,6 @@ job_id,skill
 5992549728,Tableau
 5992549728,Spark
 5991321419,Looker
-5990448192,AWS
-5990448191,AWS
 5990448057,Python
 5990448057,SQL
 5989806932,Python
@@ -753,6 +753,7 @@ job_id,skill
 5986479767,Python
 5986476393,Business Intelligence
 5986472279,Business Intelligence
+5995403789,Power BI
 5994790425,Power BI
 5994790425,Business Intelligence
 5990296008,Power BI
